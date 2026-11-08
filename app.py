@@ -1,1 +1,1 @@
-Iam are leaning the devops
+I am learning the devops
