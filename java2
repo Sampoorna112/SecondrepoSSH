@@ -3,4 +3,4 @@ merge conflict
 x=30
 y=40
 z=50
-D =X+y+z
+D =X+y+z=120
