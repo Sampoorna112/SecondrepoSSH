@@ -1,1 +1,9 @@
 Hi welcome to python class
+
+now we are learning the pull before push
+
+dev1            Action                      dev2
+c1,c2           push                        c1,c2
+dev1            not pull the c3       ---   push the c3   >----c3
+commit the c4   try to push to git hub he got the error
+                  
