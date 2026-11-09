@@ -2,3 +2,5 @@ merge conflict
 
 x=30
 y=40
+z=50
+D=x+y+z
