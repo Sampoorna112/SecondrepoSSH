@@ -1,6 +1,1 @@
-merge conflict
-
-x=30
-y=40
-z=50
-D=x+y+z=1
+system.out.println("welcome to development")
