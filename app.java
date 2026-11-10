@@ -1,1 +1,1 @@
-merge conflicts in Github
+merge conflicts in Github.
