@@ -1,1 +1,1 @@
-system.out.println("welcome to main")
+system.out.println("welcome to main");
