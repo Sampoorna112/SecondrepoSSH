@@ -1,1 +1,1 @@
-select * from employee
+select * from employee("employee table is empty");
