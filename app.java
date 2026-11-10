@@ -1,1 +1,1 @@
-merge conflicts in Git
+merge conflicts in Git is wrong
