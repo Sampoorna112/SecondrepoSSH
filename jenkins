@@ -1,1 +1,4 @@
 jenkins is ci and cd tool
+
+in the ci we need to build test 
+in the cd we need to perform delivery / deploy
